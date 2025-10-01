@@ -49,7 +49,7 @@ Este repositório contém o código-fonte do jogo 2D desenvolvido como projeto f
 
 👨‍💻 Equipe
 
-- David Miodownik Rsbe
+- David Miodownik Rabe
 
 - João Salgado Frazão
 
